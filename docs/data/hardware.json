@@ -1,0 +1,143 @@
+{
+  "revision": "offline-alignment-20261213",
+  "mcu": {
+    "family_id": "0x410",
+    "flash_kib": 64,
+    "core": "Cortex-M3",
+    "flash_kib_reported_replacement": 128,
+    "limit_scope": "兼容64 KiB，不以此认定芯片容量"
+  },
+  "ultrasound": {
+    "wired": false,
+    "on_servo": false,
+    "fixed_forward": false,
+    "on_vehicle_in_model": false
+  },
+  "tof": {
+    "count": 3,
+    "beam_by_port": [
+      "left",
+      "right",
+      "center"
+    ],
+    "address_7bit": [
+      48,
+      50,
+      52
+    ],
+    "period_ms": 20,
+    "max_frame_age_ms": 80,
+    "stop_without_frame_ms": 300,
+    "invalid_frame_m": -1,
+    "distance_mode": 1,
+    "budget_ms": 20,
+    "roi": [
+      16,
+      8
+    ],
+    "nominal_short_range_m": 1.3,
+    "side_angle_deg": 60.0,
+    "tilt_deg": 3.5
+  },
+  "drive": {
+    "wheel_diameter_m": 0.048,
+    "track_width_m": 0.142,
+    "encoder_counts_per_wheel_rev": 270.0,
+    "left_motor_sign": 1,
+    "right_motor_sign": -1,
+    "encoder_quadrature_edges_per_rev_nominal": 40818,
+    "capture": "TIM2 rising A, sample B",
+    "phase_a_pins": [
+      "PB3",
+      "PA15"
+    ],
+    "phase_b_pins": [
+      "PB4",
+      "PB5"
+    ],
+    "positive_when_b_high": [
+      true,
+      true
+    ],
+    "absolute_counts_per_revolution_measured": false,
+    "wheel_driver_channels": [
+      "B",
+      "A"
+    ],
+    "legacy_cpr": 10204.5,
+    "pwm_period": 3600,
+    "pwm_limit": 2520,
+    "track_source": "用户给定外宽171 mm。主假设沿用旧轮心142 mm、胎宽19 mm，两端各留5 mm轮毂外廓预算。若外宽指胎面边缘，19 mm胎配152 mm轮心作为并列假设。未独立测得胎宽或轮心距。",
+    "wheel_width_m": 0.019,
+    "outer_width_m": 0.171,
+    "track_width_measured": false,
+    "wheel_width_measured": false,
+    "outboard_allowance_m": 0.005
+  },
+  "gray": {
+    "forward_m": 0.123,
+    "channel_1_on_left": true,
+    "raw_black": [
+      80,
+      121,
+      71,
+      57,
+      72,
+      69,
+      49,
+      88
+    ],
+    "raw_white": [
+      209,
+      255,
+      255,
+      218,
+      214,
+      242,
+      162,
+      253
+    ],
+    "address_candidates": [
+      "0x4c",
+      "0x4d",
+      "0x4e",
+      "0x4f"
+    ],
+    "pitch_m": 0.012,
+    "optical_height_m": 0.0059
+  },
+  "provenance": {
+    "ultrasound": "用户确认 US-100 尚未接线、未装到舵机。车身是否携带散件未知，物理模型暂不计旧前向支架和 US-100 质量。",
+    "drive": "末次分轮记录 22:03 B→左 PB8、A→右 PB7，前进均正计数。每轮 A 相上升沿脉冲数暂用 15:59 六组记录的中位数。原 10204.5 仅供历史对照。直径48 mm、中心距142 mm采用旧装配。灰度前伸123 mm 沿用交接开发版，缺独立量测。",
+    "tof": "2026-12-13 分向实测，端口顺序 PA0/PA1/PA4 对应左/右/中。控制层按左/中/右读取。安装角仍为模型值。",
+    "gray": "2026-12-13 赛道白底、黑底各 200 帧中位数。0x4C 原始模式，通道 1 在左。",
+    "range_model": "比赛采用短距 20 ms、16×8 ROI，典型有效上限按 ST UM2510 的 1.3 m。实车验收中，中通道长距模式测出 1.82–1.87 m，随后已恢复比赛设置。",
+    "battery": "PA2 已确认接入分压。启动按当时滤波电压判定；一次地址专项测试中有 152/1000 个样本短时超过 13.0 V。",
+    "mechanics": "5 mm端部仅是未知外廓预算，非实测轮毂。灰度下置支架和5.9 mm离地为建模假设。三路 ToF 角度、整车质量与惯量为估计。"
+  },
+  "commissioning": {
+    "gray_handshake": true,
+    "tof_frame_mask": 7,
+    "battery_adc_validated": true,
+    "battery_start_window_v": [
+      9.75,
+      13.0
+    ],
+    "scope": "静态记录用于离线推演，当前板载版本及接线未知，未授权实车操作。",
+    "evidence": [
+      "measurements/sensors_live_20261213_173037_477619.json",
+      "measurements/wheel_pair9_20261213_220306_381675.json",
+      "measurements/hand_summary_20261213_1559.json",
+      "measurements/ground.csv",
+      "measurements/灰度黑白对照_20261213.csv",
+      "measurements/ToF通道核对_20261213.csv"
+    ]
+  },
+  "battery": {
+    "adc_ratio": 11.0,
+    "adc_bits": 12,
+    "vref": 3.3,
+    "adc_pin": "PA2",
+    "filter": 0.05
+  }
+}

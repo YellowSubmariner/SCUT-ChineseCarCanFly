@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 338" width="1050" height="338" role="img" aria-labelledby="title desc">
+  <title id="title">SCUT-ChineseCarCanFly 感知与控制系统</title>
+  <desc id="desc">感为八路灰度、三路 VL53L1X 激光测距与 156 路点车载地图输入 STM32F103C8T6，执行 EKF 地图判线、DWA 双圆绕障与 1 ms 双轮编码器速度闭环。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#A996DC"/>
+    </marker>
+    <marker id="back" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#8CFF26"/>
+    </marker>
+    <style>
+      text{font-family:Arial,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-size:18px;fill:#F2EEFC;text-anchor:middle}
+      .head{font-weight:700;font-size:21px;fill:#FFFFFF}
+      .note{font-size:14.5px;fill:#B8A8DE}
+      .accent{fill:#8CFF26;font-weight:700;font-size:15.5px}
+      .tag{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;fill:#FF6A1A;text-anchor:start;font-weight:700}
+      .wire{fill:none;stroke:#A996DC;stroke-width:2.3;marker-end:url(#arrow)}
+    </style>
+  </defs>
+
+  <!-- Card background -->
+  <rect width="1050" height="338" rx="14" fill="#130B21" stroke="#3B2368" stroke-width="1.5"/>
+
+  <!-- Subtle EVA-01 top accent bar -->
+  <rect x="24" y="14" width="32" height="5" rx="2" fill="#8CFF26"/>
+  <rect x="61" y="14" width="12" height="5" rx="2" fill="#FF6A1A"/>
+  <text x="82" y="21" class="tag">EVA-01 // CONTROL PIPELINE</text>
+
+  <!-- Left input blocks -->
+  <g fill="#1D1135" stroke="#4D2E87" stroke-width="1.5">
+    <rect x="24" y="42" width="232" height="72" rx="10"/>
+    <rect x="24" y="128" width="232" height="72" rx="10"/>
+    <rect x="24" y="214" width="232" height="66" rx="10"/>
+  </g>
+
+  <!-- Right actuation blocks -->
+  <g fill="#1D1135" stroke="#4D2E87" stroke-width="1.5">
+    <rect x="786" y="46" width="240" height="76" rx="10"/>
+    <rect x="786" y="152" width="240" height="84" rx="10"/>
+  </g>
+
+  <!-- Center MCU hero block -->
+  <rect x="334" y="42" width="368" height="202" rx="12" fill="#231244" stroke="#8CFF26" stroke-width="2"/>
+  <line x1="358" y1="90" x2="678" y2="90" stroke="#533290" stroke-width="1.5"/>
+
+  <!-- Orange corner marker on MCU block -->
+  <rect x="334" y="42" width="8" height="28" rx="2" fill="#FF6A1A"/>
+
+  <!-- Signal wires -->
+  <g class="wire">
+    <path d="M256 78H325"/>
+    <path d="M256 164H325"/>
+    <path d="M256 247H292V210H325"/>
+    <path d="M702 84H777"/>
+    <path d="M906 122V143"/>
+  </g>
+
+  <!-- Encoder feedback loop -->
+  <path d="M906 236V294H518V254" fill="none" stroke="#8CFF26" stroke-width="2.6" marker-end="url(#back)"/>
+  <rect x="604" y="279" width="216" height="28" rx="6" fill="#130B21"/>
+
+  <!-- Labels: Left inputs -->
+  <text x="140" y="72" class="head" style="font-size:18px">感为 V3.6 八路灰度</text>
+  <text x="140" y="97" class="note">12 mm 间距 · I²C 0x4C</text>
+
+  <text x="140" y="158" class="head" style="font-size:18px">VL53L1X ×3 激光测距</text>
+  <text x="140" y="183" class="note">0° / ±60° · 20 ms 采样</text>
+
+  <text x="140" y="242" class="head" style="font-size:18px">156 路点车载地图</text>
+  <text x="140" y="266" class="note">3100×1000 扫描图提取</text>
+
+  <!-- Labels: Center MCU -->
+  <text x="518" y="74" class="head">STM32F103C8T6</text>
+  <text x="518" y="126">EKF 位姿估计 · 地图判线</text>
+  <text x="518" y="164">DWA 21 轨迹双圆绕障　<tspan fill="#8CFF26" font-weight="700">5 ms</tspan></text>
+  <text x="518" y="202">编码器双轮速度闭环　<tspan fill="#8CFF26" font-weight="700">1 ms</tspan></text>
+  <text x="518" y="229" class="note" style="font-size:13px">导航与航向校验 · 终点跨线电子手刹</text>
+
+  <!-- Labels: Right actuation -->
+  <text x="906" y="78" class="head" style="font-size:19px">D157B 驱动板</text>
+  <text x="906" y="104" class="note">双 AT8236 · 5V / 3.3V 稳压</text>
+
+  <text x="906" y="188" class="head" style="font-size:19px">MG310 左右电机</text>
+  <text x="906" y="214" class="note">1:20 差速转向 · 48 mm 轮</text>
+
+  <!-- Feedback label -->
+  <text x="712" y="298" class="accent">双轮编码器反馈 (1 ms)</text>
+
+  <!-- Small wire labels -->
+  <text x="291" y="69" class="note" style="font-size:12px">I²C</text>
+  <text x="291" y="155" class="note" style="font-size:12px">I²C</text>
+  <text x="740" y="74" class="note" style="font-size:12px">PWM</text>
+</svg>

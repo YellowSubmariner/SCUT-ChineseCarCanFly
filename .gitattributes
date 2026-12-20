@@ -1,0 +1,20 @@
+* -text
+*.md text eol=lf
+*.svg text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.py text eol=lf
+*.c text eol=lf
+*.h text eol=lf
+*.yml text eol=lf
+*.html text eol=lf
+*.stl binary
+*.3mf binary
+*.glb binary
+*.dxf binary
+*.pptx binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.mp4 binary
