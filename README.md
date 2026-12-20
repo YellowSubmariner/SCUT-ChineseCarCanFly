@@ -26,4 +26,18 @@
 - **仿真与验证**　[仿真与审计总览](simulation/README.md) · [MuJoCo SIL 脚本](simulation/scripts/run_authoritative_sim.py) · [3D 干涉校验](simulation/scripts/audit_3d_assembly_clash.py) · [L7 时序统计](docs/data/L7_timing_stats.csv)
 - **答辩与展示**　[项目总结](docs/README.md) · [答辩 PPT（轻量版）](docs/presentation-lite.pptx) · [静态 PDF 备份](docs/report-backup.pdf) · [实车视频](docs/demo.mp4)
 
+## 特别鸣谢
+
+<table>
+  <tr>
+    <td width="60%" valign="middle">
+      <p>特别感谢 <strong>袁苡瑞</strong> 同学以及人工智能专业第一名团队的开源项目 <a href="https://github.com/xinxiangchen/FlyingCar">xinxiangchen/FlyingCar</a>。</p>
+      <p>本项目的 GitHub 主页界面与展示结构参考自 <a href="https://github.com/xinxiangchen/FlyingCar">FlyingCar</a>；更衷心感谢 <strong>袁苡瑞</strong> 同学在<strong>比赛前 12 个小时</strong>提供的那一块 <strong>IMU</strong>——如果没有那块 IMU，我们组将无法获得冠军。</p>
+    </td>
+    <td width="40%" align="center" valign="middle">
+      <img src="docs/images/thanks-yuanyirui.jpg" alt="特别鸣谢袁苡瑞同学" width="320" />
+    </td>
+  </tr>
+</table>
+
 开源范围、第三方依赖与素材许可请见 [来源与许可](NOTICE.md)。
