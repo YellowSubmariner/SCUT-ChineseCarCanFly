@@ -32,7 +32,7 @@
   <tr>
     <td width="60%" valign="middle">
       <p>特别感谢 <strong>袁苡瑞</strong> 同学以及人工智能专业第一名团队的开源项目 <a href="https://github.com/xinxiangchen/FlyingCar">xinxiangchen/FlyingCar</a>。</p>
-      <p>本项目的 GitHub 主页界面与展示结构参考自 <a href="https://github.com/xinxiangchen/FlyingCar">FlyingCar</a>；更衷心感谢 <strong>袁苡瑞</strong> 同学在<strong>比赛前 12 个小时</strong>提供的那一块 <strong>IMU</strong>——如果没有那块 IMU，我们组可能没办法夺冠。</p>
+      <p>本项目的 GitHub 主页界面的展示参考自 <a href="https://github.com/xinxiangchen/FlyingCar">FlyingCar</a>；更衷心感谢 <strong>袁苡瑞</strong> 同学在<strong>比赛前 12 个小时</strong>提供的那一块 <strong>IMU</strong>——如果没有那块 IMU，我们组可能没办法夺冠。</p>
     </td>
     <td width="40%" align="center" valign="middle">
       <img src="docs/images/thanks-yuanyirui.jpg" alt="特别鸣谢袁苡瑞同学" width="320" />
