@@ -5,4 +5,4 @@
 - 团队原创的机械图纸（`hardware/dxf/`、`hardware/print/`、`hardware/cad/`）与项目文档按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 分享，署名 SCUT-ChineseCarCanFly 团队，修改时请注明变化。
 - 华南理工大学《重走古丝路》赛道图案、障碍物扫描原型、第三方模块照片及赛事商标/标识归原权利方所有；本项目仅作课程实训成果展示，另行使用请取得相应许可。
 - `docs/images/hero.webp`、`docs/images/eva-poster.jpg`、`docs/images/eva-action.jpg` 采用 EVA-01 配色风格制作用于课程汇报与仓库视觉展示，不隶属于任何官方作品。
-- 项目主页结构参考了 [xinxiangchen/FlyingCar](https://github.com/xinxiangchen/FlyingCar)。
+- 本仓库的 GitHub 主页页面展示形式参考了 [xinxiangchen/FlyingCar](https://github.com/xinxiangchen/FlyingCar)。
